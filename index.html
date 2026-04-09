@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <title>Contador de Palavras e Caracteres Online Grátis | Ferramenta de Texto</title>
     <meta name="description" content="Conte palavras, caracteres, frases e parágrafos do seu texto online e grátis. Ferramenta rápida para contar palavras, calcular tempo de leitura e fala. Ideal para SEO, redes sociais e trabalhos académicos.">
     <meta name="keywords" content="contador de palavras, contar caracteres, contador de caracteres online, contar palavras online, ferramenta de texto, contador de frases, tempo de leitura, contador palavras grátis, contar letras, contador texto português">
@@ -11,8 +12,10 @@
     <meta property="og:title" content="Contador de Palavras e Caracteres Online Grátis">
     <meta property="og:description" content="Conte palavras, caracteres, frases e parágrafos instantaneamente. Ferramenta gratuita e fácil de usar.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://contador-de-palavras-blond.vercel.app">
+    <meta property="og:locale" content="pt_PT">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="">
+    <link rel="canonical" href="https://contador-de-palavras-blond.vercel.app">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -170,9 +173,61 @@
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Contador de Palavras. Todos os direitos reservados.</p>
+            <nav style="margin-top: 12px;">
+                <a href="sobre.html" style="color: var(--primary-light); text-decoration: none; margin: 0 10px;">Sobre</a>
+                <a href="privacidade.html" style="color: var(--primary-light); text-decoration: none; margin: 0 10px;">Política de Privacidade</a>
+            </nav>
         </div>
     </footer>
 
     <script src="script.js"></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Como funciona o contador de palavras?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "O nosso contador de palavras analisa o texto que introduz em tempo real. Basta colar ou escrever o seu texto na caixa de texto acima e os resultados são atualizados automaticamente. Conta palavras, caracteres (com e sem espaços), frases, parágrafos e calcula o tempo estimado de leitura e de fala."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Como é calculado o tempo de leitura?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "O tempo de leitura é calculado com base numa média de 200 palavras por minuto, que é a velocidade média de leitura de um adulto em português. O tempo de fala utiliza uma média de 130 palavras por minuto, correspondente à velocidade de discurso moderada."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Esta ferramenta é gratuita?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sim, o contador de palavras é totalmente gratuito e sem limites. Pode usar quantas vezes quiser, sem necessidade de registo ou criação de conta. A ferramenta funciona inteiramente no seu navegador, sem enviar dados para qualquer servidor."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "O meu texto é guardado ou partilhado?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Não. Todo o processamento do texto é feito localmente no seu navegador. Nenhum texto é enviado para servidores externos, guardado em bases de dados ou partilhado com terceiros. A sua privacidade é totalmente garantida."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Quantos caracteres posso contar?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Não existe limite prático de caracteres. A ferramenta consegue processar textos muito longos, incluindo livros inteiros. No entanto, para textos extremamente longos (centenas de milhares de palavras), poderá notar um ligeiro atraso no processamento, dependendo do desempenho do seu dispositivo."
+                }
+            }
+        ]
+    }
+    </script>
 </body>
 </html>
