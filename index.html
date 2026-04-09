@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Palavras e Caracteres Online Grátis | Ferramenta de Texto</title>
+    <meta name="description" content="Conte palavras, caracteres, frases e parágrafos do seu texto online e grátis. Ferramenta rápida para contar palavras, calcular tempo de leitura e fala. Ideal para SEO, redes sociais e trabalhos académicos.">
+    <meta name="keywords" content="contador de palavras, contar caracteres, contador de caracteres online, contar palavras online, ferramenta de texto, contador de frases, tempo de leitura, contador palavras grátis, contar letras, contador texto português">
+    <meta name="author" content="Contador de Palavras">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Contador de Palavras e Caracteres Online Grátis">
+    <meta property="og:description" content="Conte palavras, caracteres, frases e parágrafos instantaneamente. Ferramenta gratuita e fácil de usar.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <h1>Contador de <span class="gradient-text">Palavras</span></h1>
+            </div>
+            <p class="subtitle">Conte palavras, caracteres, frases e parágrafos instantaneamente</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Ad Space Top -->
+        <div class="ad-space" id="ad-top">
+            <span>Espaço Publicitário</span>
+        </div>
+
+        <section class="editor-section">
+            <div class="editor-card">
+                <div class="editor-toolbar">
+                    <span class="toolbar-label">Cole ou escreva o seu texto abaixo</span>
+                    <div class="toolbar-actions">
+                        <button class="btn btn-secondary" id="btn-copy" title="Copiar texto">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            <span>Copiar</span>
+                        </button>
+                        <button class="btn btn-danger" id="btn-clear" title="Limpar texto">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                            <span>Limpar</span>
+                        </button>
+                    </div>
+                </div>
+                <textarea id="text-input" placeholder="Comece a escrever ou cole o seu texto aqui para contar palavras, caracteres, frases e muito mais..." rows="10"></textarea>
+            </div>
+        </section>
+
+        <section class="stats-section" aria-label="Estatísticas do texto">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-badge">1</div>
+                    <div class="stat-value gradient-text" id="stat-words">0</div>
+                    <div class="stat-label">Palavras</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">2</div>
+                    <div class="stat-value gradient-text" id="stat-chars">0</div>
+                    <div class="stat-label">Caracteres</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">3</div>
+                    <div class="stat-value gradient-text" id="stat-chars-no-space">0</div>
+                    <div class="stat-label">Caracteres sem espaços</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">4</div>
+                    <div class="stat-value gradient-text" id="stat-sentences">0</div>
+                    <div class="stat-label">Frases</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">5</div>
+                    <div class="stat-value gradient-text" id="stat-paragraphs">0</div>
+                    <div class="stat-label">Parágrafos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">6</div>
+                    <div class="stat-value gradient-text" id="stat-read-time">0 min</div>
+                    <div class="stat-label">Tempo de leitura</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-badge">7</div>
+                    <div class="stat-value gradient-text" id="stat-speak-time">0 min</div>
+                    <div class="stat-label">Tempo de fala</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Space Middle -->
+        <div class="ad-space" id="ad-middle">
+            <span>Espaço Publicitário</span>
+        </div>
+
+        <section class="content-section">
+            <h2>Para Que Serve um <span class="gradient-text">Contador de Palavras</span>?</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>SEO e Marketing Digital</h3>
+                    <p>Optimize os seus artigos para motores de busca. O comprimento ideal de conteúdo varia entre 1.500 e 2.500 palavras para artigos de blog. Garanta que os seus meta títulos têm até 60 caracteres e as meta descrições até 160 caracteres.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Redes Sociais</h3>
+                    <p>Respeite os limites de caracteres das redes sociais: Twitter/X permite 280 caracteres, o LinkedIn até 3.000 nos posts, e o Instagram até 2.200 nas legendas. Com esta ferramenta, nunca ultrapassa os limites.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Trabalhos Académicos</h3>
+                    <p>Verifique se os seus ensaios, teses e dissertações cumprem os requisitos de extensão. Muitas universidades portuguesas exigem um número mínimo e máximo de palavras para cada trabalho académico.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✍️</div>
+                    <h3>Escrita Criativa e Profissional</h3>
+                    <p>Controle o tamanho dos seus textos, sejam emails profissionais, histórias, guiões ou conteúdos para websites. Saiba exatamente quanto tempo o leitor demorará a ler o seu texto.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Perguntas <span class="gradient-text">Frequentes</span></h2>
+
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Como funciona o contador de palavras?</summary>
+                    <p>O nosso contador de palavras analisa o texto que introduz em tempo real. Basta colar ou escrever o seu texto na caixa de texto acima e os resultados são atualizados automaticamente. Conta palavras, caracteres (com e sem espaços), frases, parágrafos e calcula o tempo estimado de leitura e de fala.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Como é calculado o tempo de leitura?</summary>
+                    <p>O tempo de leitura é calculado com base numa média de 200 palavras por minuto, que é a velocidade média de leitura de um adulto em português. O tempo de fala utiliza uma média de 130 palavras por minuto, correspondente à velocidade de discurso moderada.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Esta ferramenta é gratuita?</summary>
+                    <p>Sim, o contador de palavras é totalmente gratuito e sem limites. Pode usar quantas vezes quiser, sem necessidade de registo ou criação de conta. A ferramenta funciona inteiramente no seu navegador, sem enviar dados para qualquer servidor.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>O meu texto é guardado ou partilhado?</summary>
+                    <p>Não. Todo o processamento do texto é feito localmente no seu navegador. Nenhum texto é enviado para servidores externos, guardado em bases de dados ou partilhado com terceiros. A sua privacidade é totalmente garantida.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Quantos caracteres posso contar?</summary>
+                    <p>Não existe limite prático de caracteres. A ferramenta consegue processar textos muito longos, incluindo livros inteiros. No entanto, para textos extremamente longos (centenas de milhares de palavras), poderá notar um ligeiro atraso no processamento, dependendo do desempenho do seu dispositivo.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Ad Space Bottom -->
+        <div class="ad-space" id="ad-bottom">
+            <span>Espaço Publicitário</span>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Contador de Palavras. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
